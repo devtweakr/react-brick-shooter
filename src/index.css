@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0d121c;
+    color: #eef2f8;
+    margin: 0;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-nums {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes level-flash {
+  0% {
+    color: #34d399;
+    transform: scale(1.3);
+    text-shadow: 0 0 14px rgba(52, 211, 153, 0.9);
+  }
+  30% {
+    color: #fde047;
+    transform: scale(1.22);
+    text-shadow: 0 0 16px rgba(253, 224, 71, 0.85);
+  }
+  65% {
+    color: #34d399;
+    transform: scale(1.08);
+    text-shadow: 0 0 10px rgba(52, 211, 153, 0.45);
+  }
+  100% {
+    color: #ffffff;
+    transform: scale(1);
+    text-shadow: none;
+  }
+}
+
+@keyframes level-box-flash {
+  0% {
+    background-color: rgba(16, 185, 129, 0.28);
+    box-shadow: 0 0 0 1px rgba(52, 211, 153, 0.55);
+  }
+  45% {
+    background-color: rgba(250, 204, 21, 0.16);
+    box-shadow: 0 0 0 1px rgba(250, 204, 21, 0.4);
+  }
+  100% {
+    background-color: transparent;
+    box-shadow: 0 0 0 1px transparent;
+  }
+}
+
+.animate-level-flash {
+  display: inline-block;
+  transform-origin: left center;
+  animation: level-flash 1.15s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-level-box-flash {
+  animation: level-box-flash 1.15s ease-out both;
+}

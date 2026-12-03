@@ -1,0 +1,6 @@
+{
+  "name": "react-brick-shooter",
+  "description": "Classic 4-sided brick shooting puzzle game with Strategy and Arcade modes, special bricks, undo support, and high-score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
